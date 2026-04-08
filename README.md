@@ -140,7 +140,7 @@ bash start.sh
 
 ## How It Works
 
-Claude Code stores all its usage data locally in `~/.claude/`. This dashboard parses those files directly -- **your data never leaves your machine**.
+Claude Code stores all its usage data locally in `~/.claude/`. This dashboard parses those files directly -- **your data never leaves your machine**. 
 
 ```
 ~/.claude/
